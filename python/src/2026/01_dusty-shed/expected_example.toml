@@ -1,0 +1,17 @@
+[part1-example1]
+interpreter = "cpython-314"
+code = "aoc202601.py"
+input_path = "example1.txt"
+value = 186_276
+solved = true
+duration = 2.0209699869155884e-06
+parse_duration = 3.6578974686563015e-05
+
+[part2-example1]
+interpreter = "cpython-314"
+code = "aoc202601.py"
+input_path = "example1.txt"
+value = 193_050
+solved = true
+duration = 2.9280781745910645e-06
+parse_duration = 3.6578974686563015e-05
