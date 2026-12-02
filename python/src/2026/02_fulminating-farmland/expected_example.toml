@@ -1,0 +1,143 @@
+[part1-example1]
+interpreter = "cpython-314"
+code = "aoc202602.py"
+input_path = "example1.txt"
+value = 16
+solved = true
+duration = 1.01790064945817e-05
+parse_duration = 1.101987436413765e-06
+
+[part1-example2]
+interpreter = "cpython-314"
+code = "aoc202602.py"
+input_path = "example2.txt"
+value = 11
+solved = true
+duration = 7.356051355600357e-06
+parse_duration = 1.244945451617241e-06
+
+[part1-example3]
+interpreter = "cpython-314"
+code = "aoc202602.py"
+input_path = "example3.txt"
+value = 30
+solved = true
+duration = 3.0594062991440296e-05
+parse_duration = 9.93022695183754e-07
+
+[part1-example4]
+interpreter = "cpython-314"
+code = "aoc202602.py"
+input_path = "example4.txt"
+value = 35
+solved = true
+duration = 5.177920684218407e-06
+parse_duration = 8.880160748958588e-07
+
+[part1-example5]
+interpreter = "cpython-314"
+code = "aoc202602.py"
+input_path = "example5.txt"
+value = 16
+solved = true
+duration = 5.812034942209721e-06
+parse_duration = 9.629875421524048e-07
+
+[part1-example6]
+interpreter = "cpython-314"
+code = "aoc202602.py"
+input_path = "example6.txt"
+value = 21
+solved = true
+duration = 5.765003152191639e-06
+parse_duration = 8.280621841549873e-07
+
+[part1-example7]
+interpreter = "cpython-314"
+code = "aoc202602.py"
+input_path = "example7.txt"
+value = 37
+solved = true
+duration = 9.12696123123169e-06
+parse_duration = 1.0640360414981842e-06
+
+[part1-example8]
+interpreter = "cpython-314"
+code = "aoc202602.py"
+input_path = "example8.txt"
+value = 23
+solved = true
+duration = 6.13299198448658e-06
+parse_duration = 7.980270311236382e-07
+
+[part2-example1]
+interpreter = "cpython-314"
+code = "aoc202602.py"
+input_path = "example1.txt"
+value = 25
+solved = true
+duration = 8.690054528415203e-06
+parse_duration = 1.101987436413765e-06
+
+[part2-example2]
+interpreter = "cpython-314"
+code = "aoc202602.py"
+input_path = "example2.txt"
+value = 31
+solved = true
+duration = 9.177019819617271e-06
+parse_duration = 1.244945451617241e-06
+
+[part2-example3]
+interpreter = "cpython-314"
+code = "aoc202602.py"
+input_path = "example3.txt"
+value = 31
+solved = true
+duration = 6.612972356379032e-06
+parse_duration = 9.93022695183754e-07
+
+[part2-example4]
+interpreter = "cpython-314"
+code = "aoc202602.py"
+input_path = "example4.txt"
+value = 35
+solved = true
+duration = 9.13301482796669e-06
+parse_duration = 8.880160748958588e-07
+
+[part2-example5]
+interpreter = "cpython-314"
+code = "aoc202602.py"
+input_path = "example5.txt"
+value = 32
+solved = true
+duration = 9.277020581066608e-06
+parse_duration = 9.629875421524048e-07
+
+[part2-example6]
+interpreter = "cpython-314"
+code = "aoc202602.py"
+input_path = "example6.txt"
+value = 33
+solved = true
+duration = 1.1687981896102428e-05
+parse_duration = 8.280621841549873e-07
+
+[part2-example7]
+interpreter = "cpython-314"
+code = "aoc202602.py"
+input_path = "example7.txt"
+value = 55
+solved = true
+duration = 1.273199450224638e-05
+parse_duration = 1.0640360414981842e-06
+
+[part2-example8]
+interpreter = "cpython-314"
+code = "aoc202602.py"
+input_path = "example8.txt"
+value = 103
+solved = true
+duration = 1.3489043340086937e-05
+parse_duration = 7.980270311236382e-07
