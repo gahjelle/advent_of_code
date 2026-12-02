@@ -1,6 +1,5 @@
 """AoC 11, 2015: Corporate Policy."""
 
-
 # Standard library imports
 import functools
 import pathlib

@@ -40,6 +40,7 @@ def part1(rounds):
         )
     )["score"].sum()
 
+
 def part2(rounds):
     """Solve part 2."""
     return (
@@ -48,7 +49,6 @@ def part2(rounds):
             score=lambda df: df["me"] + 3 * df["outcome"],
         )
     )["score"].sum()
-
 
 
 def solve(puzzle_input):

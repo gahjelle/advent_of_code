@@ -82,8 +82,8 @@ def construct_masks(mask):
     if idx == -1:
         yield mask
     else:
-        yield from construct_masks(f"{mask[:idx]}0{mask[idx + 1:]}")
-        yield from construct_masks(f"{mask[:idx]}1{mask[idx + 1:]}")
+        yield from construct_masks(f"{mask[:idx]}0{mask[idx + 1 :]}")
+        yield from construct_masks(f"{mask[:idx]}1{mask[idx + 1 :]}")
 
 
 def update_mask_with_address(mask, address):

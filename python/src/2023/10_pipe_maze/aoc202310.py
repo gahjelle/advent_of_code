@@ -1,6 +1,5 @@
 """AoC 10, 2023: Pipe Maze."""
 
-
 # Standard library imports
 import pathlib
 import sys

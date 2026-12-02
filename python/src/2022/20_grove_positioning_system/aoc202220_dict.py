@@ -1,6 +1,5 @@
 """AoC 20, 2022: Grove Positioning System."""
 
-
 # Standard library imports
 import itertools
 import pathlib

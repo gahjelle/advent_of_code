@@ -1,6 +1,5 @@
 """AoC 3, 2023: Gear Ratios."""
 
-
 # Standard library imports
 import collections
 import itertools

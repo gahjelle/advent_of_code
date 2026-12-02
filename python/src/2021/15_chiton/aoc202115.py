@@ -45,7 +45,7 @@ def expand(risks, num_tile_rows, num_tile_cols):
     for row, col in itertools.product(range(num_tile_rows), range(num_tile_cols)):
         tiled[
             num_rows * row : num_rows * (row + 1), num_cols * col : num_cols * (col + 1)
-        ] += (row + col)
+        ] += row + col
 
     tiled[tiled > 9] -= 9
     return tiled

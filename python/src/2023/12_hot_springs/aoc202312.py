@@ -53,10 +53,15 @@ def count_arrangements(springs, groups):
         total += count_arrangements(springs[1:], groups)
 
     # Group of damaged springs
-    if springs[0] in "#?" and (
-        group <= len(springs)  # Enough springs left to fill group
-        and "." not in springs[:group]  # No operational spring inside group
-        and (group == len(springs) or springs[group] != "#")  # Spring after group works
+    if (
+        springs[0] in "#?"
+        and (
+            group <= len(springs)  # Enough springs left to fill group
+            and "." not in springs[:group]  # No operational spring inside group
+            and (
+                group == len(springs) or springs[group] != "#"
+            )  # Spring after group works
+        )
     ):
         total += count_arrangements(springs[group + 1 :], groups[1:])
 

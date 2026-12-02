@@ -1,6 +1,5 @@
 """AoC 10, 2022: Cathode-Ray Tube."""
 
-
 # Standard library imports
 import contextlib
 import itertools

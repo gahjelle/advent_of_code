@@ -76,7 +76,7 @@ def run_program(program, a, b, c):
             case [7, combo]:
                 c = a >> convert[combo]
             case _:
-                print(f"Unknown statement: {program[pointer:pointer+2]}")
+                print(f"Unknown statement: {program[pointer : pointer + 2]}")
         pointer += step
     return output
 

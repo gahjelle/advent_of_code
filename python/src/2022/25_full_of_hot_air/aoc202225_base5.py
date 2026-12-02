@@ -34,9 +34,7 @@ def from_snafu(snafu):
     >>> from_snafu("1=11-2")
     2022
     """
-    return sum(
-        5**power * FROM_SNAFU[digit] for power, digit in enumerate(snafu[::-1])
-    )
+    return sum(5**power * FROM_SNAFU[digit] for power, digit in enumerate(snafu[::-1]))
 
 
 def to_snafu(decimal):
