@@ -12,7 +12,7 @@ Solutions to [Advent of Code 2025](http://adventofcode.com/) in Python:
 | 6 | Trash Compactor | ⚪️ 24.15 μs | ⚪️ 710.35 μs | 🔵 1.10 ms |
 | 7 | Laboratories | 🔵 7.65 ms | ⚪️ 448.28 μs | 🔵 1.73 ms |
 | 8 | Playground | 🔵 627.26 ms | 🔵 6.68 ms | 🔵 248.25 ms |
-| 9 | Movie Theater | ⚪️ 406.16 μs | 🔵 10.66 ms | ⚫️ 4.11 m |
+| 9 | Movie Theater | ⚪️ 257.46 μs | 🔵 19.90 ms | 🔴 2.74 s |
 | 10 | Factory | ⚪️ 972.82 μs | 🔵 11.17 ms | 🔵 141.11 ms |
 | 11 | Reactor | ⚪️ 393.39 μs | ⚪️ 73.38 μs | 🔵 1.66 ms |
 | 12 | Christmas Tree Farm | 🔵 1.08 ms | ⚪️ 590.90 μs | ⚪️ 1.40 μs |
