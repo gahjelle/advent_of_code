@@ -1,0 +1,35 @@
+[part1-example1]
+interpreter = "cpython-314"
+code = "aoc202604.py"
+input_path = "example1.txt"
+value = 16
+solved = true
+duration = 3.563601057976484e-05
+parse_duration = 1.7849961295723915e-06
+
+[part1-example2]
+interpreter = "cpython-314"
+code = "aoc202604.py"
+input_path = "example2.txt"
+value = 31
+solved = true
+duration = 7.87890749052167e-05
+parse_duration = 2.6029301807284355e-06
+
+[part2-example1]
+interpreter = "cpython-314"
+code = "aoc202604.py"
+input_path = "example1.txt"
+value = 29
+solved = true
+duration = 0.00019480299670249224
+parse_duration = 1.7849961295723915e-06
+
+[part2-example2]
+interpreter = "cpython-314"
+code = "aoc202604.py"
+input_path = "example2.txt"
+value = 16
+solved = true
+duration = 0.00014397897757589817
+parse_duration = 2.6029301807284355e-06
