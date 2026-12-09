@@ -4,8 +4,8 @@ code = "aoc202605.py"
 input_path = "example1.txt"
 value = 4_268
 solved = true
-duration = 9.338300151284784e-05
-parse_duration = 2.7719979698304087e-06
+duration = 0.0001269530039280653
+parse_duration = 2.6399502530694008e-06
 
 [part2-example1]
 interpreter = "cpython-314"
@@ -13,5 +13,5 @@ code = "aoc202605.py"
 input_path = "example1.txt"
 value = 35_332_647
 solved = true
-duration = 0.006902074001118308
-parse_duration = 2.7719979698304087e-06
+duration = 0.00927381997462362
+parse_duration = 2.6399502530694008e-06
